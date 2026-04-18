@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Mein Artist Account</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background-color: #121212; color: white; padding: 50px; }
+        h1 { color: #00ffcc; }
+        .links { margin-top: 20px; }
+        a { color: #00ffcc; text-decoration: none; border: 1px solid #00ffcc; padding: 10px; margin: 5px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <h1>Willkommen auf meiner Artist Page</h1>
+    <p>Hier erfährst du bald alles über meine neuesten Releases.</p>
+    
+    <div class="links">
+        <a href="#">Meine Musik</a>
+        <a href="#">Instagram</a>
+        <a href="#">Shop (Coming Soon)</a>
+    </div>
+</body>
+</html>
